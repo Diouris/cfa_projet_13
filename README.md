@@ -10,7 +10,7 @@ et l'amélioration d'un notebook existant (P6 - Bottleneck)
 grâce à l'IA pour fiabiliser et automatiser la validation 
 des données.
 
-**Date :** 01/05/2026
+**Date :** Mai 2026
 
 ---
 
