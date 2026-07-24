@@ -41,7 +41,10 @@ Concevoir un portfolio data analyst complet et professionnel, et démontrer sa c
   - Comparer des outils de data quality (Pandera vs Great Expectations) grâce à l'IA
   - Intégration de l'IA dans le workflow data analyst
 
-- **Soft skills :** Esprit critique, Diagnostic technique, Storytelling
+- **Soft skills :**
+  - Esprit critique
+  - Diagnostic technique
+  - Storytelling
 
 ---
 
